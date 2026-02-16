@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "670163958512",
+    "project_id": "ajithtest-cc5b2",
+    "storage_bucket": "ajithtest-cc5b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670163958512:android:5d8e11c755f17d9778e035",
+        "android_client_info": {
+          "package_name": "com.semja.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDC37WDUh2l_MQ3SjTwbx0WLNmhNmhbvgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

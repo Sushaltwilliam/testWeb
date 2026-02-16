@@ -1,0 +1,6 @@
+NSCameraUsageDescription = "ഒരു ചിത്രമെടുക്കുന്നതിന്, ഈ ആപ്പിന് ക്യാമറ ആക്‌സസ് ചെയ്യാൻ അനുമതി ആവശ്യമാണ്";
+NSLocationWhenInUseUsageDescription = "ലൊക്കേഷൻ തിരഞ്ഞെടുക്കുന്നതിന്, ലൊക്കേഷൻ ആക്‌സസ് ചെയ്യാൻ ഈ ആപ്പിന് അനുമതി ആവശ്യമാണ്";
+NSContactsUsageDescription = "കോൺടാക്റ്റ് തിരഞ്ഞെടുക്കുന്നതിന്, കോൺടാക്റ്റ് ആക്‌സസ് ചെയ്യാൻ ഈ ആപ്പിന് അനുമതി ആവശ്യമാണ്";
+PermissionGroupNotification = "അറിയിപ്പ് അയയ്‌ക്കുന്നതിന്, ഈ ആപ്പിന് അറിയിപ്പിലേക്കുള്ള ആക്‌സസ് ആവശ്യമാണ്";
+NSLocationAlwaysAndWhenInUseUsageDescription = "ഈ ആപ്പിന് ലൊക്കേഷനിലേക്ക് ആക്‌സസ് ആവശ്യമാണ്.";
+NSLocationAlwaysUsageDescription = "ഈ ആപ്പിന് ലൊക്കേഷനിലേക്ക് ആക്‌സസ് ആവശ്യമാണ്";

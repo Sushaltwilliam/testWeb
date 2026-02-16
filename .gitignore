@@ -1,0 +1,9 @@
+/build/
+/.dart_tool/
+/.idea/
+/.vscode/
+/.pub/
+/.packages
+/.flutter-plugins
+/.flutter-plugins-dependencies
+/android/.gradle/

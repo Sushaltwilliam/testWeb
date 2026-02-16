@@ -1,0 +1,6 @@
+NSCameraUsageDescription = "చిత్రాన్ని తీయడానికి, ఈ యాప్‌కి కెమెరాను యాక్సెస్ చేయడానికి అనుమతి అవసరం";
+NSLocationWhenInUseUsageDescription = "లొకేషన్‌ని ఎంచుకోవడానికి, లొకేషన్‌ని యాక్సెస్ చేయడానికి ఈ యాప్‌కి అనుమతి అవసరం";
+NSContactsUsageDescription = "పరిచయాన్ని ఎంచుకోవడానికి, పరిచయాన్ని యాక్సెస్ చేయడానికి ఈ యాప్‌కి అనుమతి అవసరం";
+PermissionGroupNotification = "నోటిఫికేషన్‌ను పంపడానికి, ఈ యాప్‌కి నోటిఫికేషన్‌కి యాక్సెస్ అవసరం";
+NSLocationAlwaysAndWhenInUseUsageDescription = "ఈ యాప్‌కి లొకేషన్ యాక్సెస్ అవసరం.";
+NSLocationAlwaysUsageDescription = "ఈ యాప్‌కి లొకేషన్ యాక్సెస్ అవసరం";

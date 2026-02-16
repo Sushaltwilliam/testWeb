@@ -1,0 +1,6 @@
+NSCameraUsageDescription = "படம் எடுக்க, இந்த பயன்பாட்டிற்கு கேமராவை அணுக அனுமதி தேவை";
+NSLocationWhenInUseUsageDescription = "இருப்பிடத்தைத் தேர்ந்தெடுக்க, இந்த பயன்பாட்டிற்கு இருப்பிடத்தை அணுக அனுமதி தேவை";
+NSContactsUsageDescription = "தொடர்பைத் தேர்ந்தெடுக்க, இந்த பயன்பாட்டிற்கு தொடர்பை அணுக அனுமதி தேவை";
+PermissionGroupNotification = "அறிவிப்பை அனுப்ப, இந்த பயன்பாட்டிற்கு அறிவிப்புக்கான அணுகல் தேவை";
+NSLocationAlwaysAndWhenInUseUsageDescription = "இந்த பயன்பாட்டிற்கு இருப்பிடத்திற்கான அணுகல் தேவை.";
+NSLocationAlwaysUsageDescription = "இந்த பயன்பாட்டிற்கு இருப்பிடத்திற்கான அணுகல் தேவை";

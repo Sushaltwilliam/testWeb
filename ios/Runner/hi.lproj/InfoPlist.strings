@@ -1,0 +1,6 @@
+NSCameraUsageDescription = "तस्वीर लेने के लिए, इस ऐप को कैमरे तक पहुंचने की अनुमति की आवश्यकता होती है";
+NSLocationWhenInUseUsageDescription = "स्थान चुनने के लिए, इस ऐप को स्थान तक पहुंचने की अनुमति की आवश्यकता होती है";
+NSContactsUsageDescription = "संपर्क चुनने के लिए, इस ऐप को संपर्क तक पहुंचने की अनुमति की आवश्यकता होती है";
+PermissionGroupNotification = "अधिसूचना भेजने के लिए, इस ऐप को अधिसूचना तक पहुंच की आवश्यकता है";
+NSLocationAlwaysAndWhenInUseUsageDescription = "इस ऐप को स्थान तक पहुंच की आवश्यकता है.";
+NSLocationAlwaysUsageDescription = "इस ऐप को स्थान तक पहुंच की आवश्यकता है";
